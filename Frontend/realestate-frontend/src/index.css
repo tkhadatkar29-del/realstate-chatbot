@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #0ea5e9 0, #020617 45%, #000 100%);
+  color: #e5e7eb;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 960px;
+  margin: 32px auto;
+  padding: 24px 20px 32px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.92);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.app-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #f9fafb;
+}
+
+.app-subtitle {
+  font-size: 0.95rem;
+  text-align: center;
+  color: #9ca3af;
+  max-width: 520px;
+  margin: 8px auto 0;
+}
+
+.card {
+  border-radius: 12px !important;
+  border: 1px solid rgba(148, 163, 184, 0.25) !important;
+  background: rgba(15, 23, 42, 0.9) !important;
+  color: #e5e7eb;
+}
+
+.card-header {
+  background: rgba(15, 23, 42, 0.95) !important;
+  border-bottom-color: rgba(148, 163, 184, 0.4) !important;
+  font-weight: 500;
+}
+
+.form-control {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #e5e7eb;
+}
+
+.form-control::placeholder {
+  color: #6b7280;
+}
+
+.form-control:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  border: none;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1d4ed8, #0284c7);
+}
+
+.btn-outline-secondary {
+  border-color: rgba(148, 163, 184, 0.7);
+  color: #e5e7eb;
+}
+
+.btn-outline-secondary:hover {
+  background: rgba(148, 163, 184, 0.1);
+}
+
+.table {
+  color: #e5e7eb;
+  font-size: 0.8rem;
+}
+
+.table thead th {
+  border-bottom-color: rgba(148, 163, 184, 0.6);
+}
+
+.table tbody tr:nth-child(odd) {
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.table tbody tr:nth-child(even) {
+  background: rgba(31, 41, 55, 0.9);
+}
